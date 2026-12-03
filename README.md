@@ -1,2 +1,4 @@
-this is a repository where I add projects I did not create that helps me with my projects for instance BE in my FE projects
-
+this is a repository where I add projects I did not create those projects help me with my own projects for instance:
+- BE of my FE projects
+- AI props that can help me.
+- scripts to automate deplyment
